@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersense — Deception Technology by Xplain</title>
+  <meta name="description" content="Cybersense bringt state-of-the-art Deception Technology in die Schweiz. Früherkennung von Cyberangriffen — präzise, frühzeitig und ohne Fehlalarme." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark"></span>
+        <span>Cybersense</span>
+        <span class="logo-by">by Xplain</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#technologie">Technologie</a>
+        <a href="#vorteile">Vorteile</a>
+        <a href="#einsatz">Einsatzfelder</a>
+        <a href="#partner">Partner</a>
+        <a href="#kontakt" class="nav-cta">Demo anfragen</a>
+      </nav>
+      <button class="nav-burger" id="navBurger" aria-label="Menü öffnen">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="grid-pattern"></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="container">
+        <div class="hero-badge reveal" data-delay="0">
+          <span class="badge-dot"></span>
+          Exklusiver Schweizer Partner
+        </div>
+        <h1 class="hero-title reveal" data-delay="100">
+          Cyberangriffe<br />
+          <span class="accent">erkennen,</span><br />
+          bevor sie schaden.
+        </h1>
+        <p class="hero-sub reveal" data-delay="200">
+          Deception Technology von Cybersense — die neue Generation der Angriffserkennung. Präzise, frühzeitig und nahezu ohne Fehlalarme. Auch in komplexen IT-Umgebungen.
+        </p>
+        <div class="hero-actions reveal" data-delay="300">
+          <a href="#kontakt" class="btn btn-primary">Demo anfragen</a>
+          <a href="#technologie" class="btn btn-ghost">Technologie entdecken</a>
+        </div>
+        <div class="hero-stats reveal" data-delay="400">
+          <div class="stat">
+            <span class="stat-num" data-count="24000">0</span>
+            <span class="stat-label">Schweizer KMU betroffen (3 Jahre)</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="99">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">weniger Fehlalarme</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="23">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Jahre Schweizer Expertise</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="section technology" id="technologie">
+      <div class="container">
+        <div class="section-label reveal">Technologie</div>
+        <div class="tech-grid">
+          <div class="tech-content reveal">
+            <h2 class="section-title">Was ist<br /><span class="accent">Deception Technology?</span></h2>
+            <p class="body-text">Deception Technology basiert auf dem Einsatz von täuschend echten Ködern — sogenannten Decoys und Honeypots. Diese imitieren echte Systeme, Dateien und Zugangsdaten in Ihrer Infrastruktur.</p>
+            <p class="body-text">Sobald ein Angreifer auf einen dieser Köder trifft, schlägt das System sofort und präzise Alarm — ohne dass ein einziges echtes System berührt wurde. Kein legitimer Benutzer interagiert je mit diesen Elementen.</p>
+            <a href="#vorteile" class="link-arrow">Alle Vorteile ansehen →</a>
+          </div>
+          <div class="tech-visual reveal" data-delay="150">
+            <div class="network-viz">
+              <div class="net-node real" style="top:20%;left:15%;" data-tooltip="Echter Server">
+                <div class="node-inner"></div>
+              </div>
+              <div class="net-node real" style="top:55%;left:10%;" data-tooltip="Workstation">
+                <div class="node-inner"></div>
+              </div>
+              <div class="net-node real" style="top:75%;left:35%;" data-tooltip="Datenbank">
+                <div class="node-inner"></div>
+              </div>
+              <div class="net-node real" style="top:25%;left:65%;" data-tooltip="File Server">
+                <div class="node-inner"></div>
+              </div>
+              <div class="net-node decoy" style="top:45%;left:42%;" data-tooltip="Honeypot">
+                <div class="node-inner"></div>
+                <div class="decoy-ring"></div>
+              </div>
+              <div class="net-node decoy" style="top:70%;left:68%;" data-tooltip="Decoy">
+                <div class="node-inner"></div>
+                <div class="decoy-ring"></div>
+              </div>
+              <div class="net-node decoy" style="top:15%;left:45%;" data-tooltip="Fake Credential">
+                <div class="node-inner"></div>
+                <div class="decoy-ring"></div>
+              </div>
+              <div class="attacker-dot" id="attackerDot"></div>
+              <svg class="net-lines" viewBox="0 0 400 300" preserveAspectRatio="none">
+                <line x1="60" y1="60" x2="168" y2="135" class="net-line"/>
+                <line x1="40" y1="165" x2="168" y2="135" class="net-line"/>
+                <line x1="140" y1="225" x2="168" y2="135" class="net-line"/>
+                <line x1="260" y1="75" x2="168" y2="135" class="net-line"/>
+                <line x1="180" y1="45" x2="168" y2="135" class="net-line"/>
+                <line x1="272" y1="210" x2="168" y2="135" class="net-line"/>
+                <line x1="168" y1="135" x2="260" y2="75" class="net-line"/>
+              </svg>
+              <div class="alert-badge" id="alertBadge">
+                <span>⚠ Angreifer erkannt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features" id="vorteile">
+      <div class="container">
+        <div class="section-label reveal">Vorteile</div>
+        <h2 class="section-title centered reveal">Warum Cybersense?</h2>
+        <p class="section-sub centered reveal" data-delay="100">Eine neue Dimension der Sicherheit — entwickelt für komplexe Umgebungen und höchste Anforderungen.</p>
+        <div class="features-grid">
+          <div class="feature-card reveal" data-delay="0">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Früherkennung</h3>
+            <p>Angriffe werden in einem sehr frühen Stadium erkannt — bevor Daten kompromittiert oder Systeme beschädigt werden können.</p>
+          </div>
+          <div class="feature-card reveal" data-delay="80">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3>Nahezu keine Fehlalarme</h3>
+            <p>Wer auf einen Köder trifft, ist ein Angreifer — Punkt. Kein legitimer Nutzer interagiert mit Decoys. Maximale Signalqualität.</p>
+          </div>
+          <div class="feature-card reveal" data-delay="160">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Nahtlose Integration</h3>
+            <p>Cybersense integriert sich in Ihre bestehende IT-Infrastruktur — ohne Agents, ohne Performanceeinbussen, ohne Betriebsunterbrechungen.</p>
+          </div>
+          <div class="feature-card reveal" data-delay="0">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Hochpräzise Forensik</h3>
+            <p>Jede Interaktion mit einem Decoy wird lückenlos protokolliert. Sie erhalten detaillierte Einblicke in Angriffsvektoren und Taktiken.</p>
+          </div>
+          <div class="feature-card reveal" data-delay="80">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+            </div>
+            <h3>Compliance-konform</h3>
+            <p>Unterstützt DSGVO-, NIS2- und branchenspezifische Compliance-Anforderungen. Vollständige Nachvollziehbarkeit für Audits.</p>
+          </div>
+          <div class="feature-card reveal" data-delay="160">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>Schweizer Expertise</h3>
+            <p>Xplain AG begleitet Sie mit über 23 Jahren Erfahrung und tiefem Marktverständnis — von der Implementierung bis zum Betrieb.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how" id="wie">
+      <div class="container">
+        <div class="section-label reveal">So funktioniert es</div>
+        <h2 class="section-title centered reveal">In drei Schritten<br />zur vollen Sicherheit</h2>
+        <div class="steps">
+          <div class="step reveal" data-delay="0">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h3>Analyse & Deployment</h3>
+              <p>Wir analysieren Ihre bestehende Infrastruktur und platzieren täuschend echte Köder — Decoys, Honeypots, Fake Credentials — strategisch in Ihrer Umgebung.</p>
+            </div>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step reveal" data-delay="120">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h3>Erkennung in Echtzeit</h3>
+              <p>Sobald ein Angreifer einen Köder berührt, wird ein präziser Alarm ausgelöst. Kein Machine-Learning-Rauschen, keine False Positives — nur echte Bedrohungen.</p>
+            </div>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step reveal" data-delay="240">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h3>Analyse & Response</h3>
+              <p>Das System liefert detaillierte forensische Daten über den Angriffsweg. Ihr Team kann sofort reagieren — oder automatisierte Massnahmen greifen ein.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASES -->
+    <section class="section usecases" id="einsatz">
+      <div class="container">
+        <div class="section-label reveal">Einsatzfelder</div>
+        <h2 class="section-title centered reveal">Für wen ist Cybersense?</h2>
+        <div class="usecase-grid">
+          <div class="usecase-card reveal" data-delay="0">
+            <div class="usecase-num">—01</div>
+            <div class="usecase-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Behörden & Kantone</h3>
+            <p>Kantonspolizeien, Staatsanwaltschaften, Gerichte und Gemeinden schützen sensible Bürger- und Verfahrensdaten mit der höchsten Erkennungsgenauigkeit.</p>
+            <div class="usecase-tags">
+              <span>Polizei</span><span>Justiz</span><span>Migration</span>
+            </div>
+          </div>
+          <div class="usecase-card reveal" data-delay="100">
+            <div class="usecase-num">—02</div>
+            <div class="usecase-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+            </div>
+            <h3>Kritische Infrastruktur</h3>
+            <p>Energieversorger, Telekommunikation und Gesundheitswesen sichern ihre OT/IT-Umgebungen gegen zielgerichtete Advanced Persistent Threats (APTs).</p>
+            <div class="usecase-tags">
+              <span>Energie</span><span>Gesundheit</span><span>Telekom</span>
+            </div>
+          </div>
+          <div class="usecase-card reveal" data-delay="200">
+            <div class="usecase-num">—03</div>
+            <div class="usecase-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <h3>Unternehmen & KMU</h3>
+            <p>Rund 24'000 Schweizer KMU wurden in den letzten drei Jahren Opfer von Cyberangriffen. Cybersense gibt auch kleinen Teams Enterprise-Sicherheit.</p>
+            <div class="usecase-tags">
+              <span>Finanzen</span><span>Industrie</span><span>KMU</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE / PARTNER -->
+    <section class="section quote-section" id="partner">
+      <div class="container">
+        <div class="quote-wrapper reveal">
+          <div class="quote-logo">
+            <span class="logo-mark large"></span>
+            <span class="quote-brand">Xplain AG</span>
+          </div>
+          <blockquote>
+            <p>«Mit Cybersense gewinnen wir einen starken Technologiepartner, der unseren bestehenden und zukünftigen Kunden eine völlig neue Dimension der Angriffserkennung ermöglicht.»</p>
+            <footer>
+              <strong>Stephan Bischof</strong>
+              <span>CEO, Xplain AG · Interlaken, Schweiz</span>
+            </footer>
+          </blockquote>
+          <div class="partner-badges">
+            <div class="partner-badge">
+              <span class="badge-label">Gegründet</span>
+              <span class="badge-value">2000</span>
+            </div>
+            <div class="partner-badge">
+              <span class="badge-label">Mitarbeitende</span>
+              <span class="badge-value">~60</span>
+            </div>
+            <div class="partner-badge">
+              <span class="badge-label">Zertifizierung</span>
+              <span class="badge-value">ISO 9001</span>
+            </div>
+            <div class="partner-badge">
+              <span class="badge-label">Partnerschaft</span>
+              <span class="badge-value">Exklusiv CH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / CONTACT -->
+    <section class="section cta-section" id="kontakt">
+      <div class="container">
+        <div class="cta-wrapper reveal">
+          <div class="cta-content">
+            <div class="section-label">Kontakt</div>
+            <h2 class="cta-title">Bereit für<br /><span class="accent">echte Sicherheit?</span></h2>
+            <p>Vereinbaren Sie eine persönliche Demo und erleben Sie, wie Cybersense Bedrohungen in Ihrer Umgebung aufdeckt — live und in Echtzeit.</p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Max Mustermann" required />
+              </div>
+              <div class="form-group">
+                <label for="org">Organisation</label>
+                <input type="text" id="org" name="org" placeholder="Muster AG" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">E-Mail</label>
+              <input type="email" id="email" name="email" placeholder="max@muster.ch" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Nachricht (optional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="Was möchten Sie schützen?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Demo anfragen</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form-note">Ihre Daten werden vertraulich behandelt und nicht an Dritte weitergegeben.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-mark"></span>
+            <span>Cybersense</span>
+            <span class="logo-by">by Xplain</span>
+          </a>
+          <p>Xplain AG ist der exklusive Schweizer Partner für Cybersense — Deception Technology für moderne IT-Sicherheit.</p>
+          <address>
+            Xplain AG<br />
+            Unterseen, Interlaken<br />
+            Schweiz
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>Produkt</h4>
+          <ul>
+            <li><a href="#technologie">Technologie</a></li>
+            <li><a href="#vorteile">Vorteile</a></li>
+            <li><a href="#wie">So funktioniert es</a></li>
+            <li><a href="#einsatz">Einsatzfelder</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Unternehmen</h4>
+          <ul>
+            <li><a href="https://www.xplain.ch/" target="_blank" rel="noopener">Xplain AG</a></li>
+            <li><a href="https://www.xplain.ch/ueber-uns/" target="_blank" rel="noopener">Über uns</a></li>
+            <li><a href="https://www.xplain.ch/cybersense-news/" target="_blank" rel="noopener">Partnerschaft</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Xplain Produkte</h4>
+          <ul>
+            <li><a href="#">Polaris / PolarisGo</a></li>
+            <li><a href="#">JustThis</a></li>
+            <li><a href="#">eneXs</a></li>
+            <li><a href="#">GeCommunity</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Xplain AG · Alle Rechte vorbehalten</p>
+        <div class="footer-links">
+          <a href="#">Datenschutz</a>
+          <a href="#">Impressum</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
